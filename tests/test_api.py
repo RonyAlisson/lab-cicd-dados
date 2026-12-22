@@ -21,7 +21,7 @@ def test_receita_do_pais(cliente):
     resposta = cliente.get("/vendas/Brasil")
 
     assert resposta.status_code == 200
-    assert resposta.json() == {"pais": "Brasil", "pedidos": 2, "receita": 130.0}
+    assert resposta.json() == {"pais": "Brasil", "pedidos": 2, "receita": 130.0, "moeda": "BRL"}
 
 
 def test_pais_sem_vendas_retorna_404(cliente):

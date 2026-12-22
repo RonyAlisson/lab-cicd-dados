@@ -27,4 +27,4 @@ def vendas_por_pais(pais: str) -> dict:
     if pedidos == 0:
         raise HTTPException(status_code=404, detail=f"Sem vendas para {pais}")
 
-    return {"pais": pais, "pedidos": pedidos, "receita": receita}
+    return {"pais": pais, "pedidos": pedidos, "receita": receita, "moeda": "BRL"}
